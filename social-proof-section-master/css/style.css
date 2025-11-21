@@ -1,0 +1,252 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: "League Spartan",sans-serif;
+    font-size: 10px;
+}
+
+:root{
+    --Very-Dark-Magenta: hsl(300, 43%, 22%);
+    --Soft-Pink: hsl(333, 80%, 67%);
+    --Dark-Grayish-Magenta: hsl(303, 10%, 53%);
+    --Light-Grayish-Magenta: hsl(300, 24%, 96%);
+    --White: hsl(0, 0%, 100%);
+}
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+    gap: 5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.bg-pattern-top-desktop{
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.bg-pattern-bottom-desktop{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.bg-pattern-top-mobile,.bg-pattern-bottom-mobile{
+    display: none;
+}
+
+.container{
+    max-width: 111rem;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1{
+    font-size: 3.2em;
+    max-width: 24rem;
+    margin-bottom: 2rem;
+    color: var(--Very-Dark-Magenta);
+    font-weight: 700;
+}
+
+h2{
+    font-size: 1.8em;
+}
+
+p{
+    font-size: 1.5em;
+    line-height: 2rem;
+}
+
+.description{
+    max-width: 38rem;
+    color: var(--Dark-Grayish-Magenta);
+}
+
+.rating{
+    display: flex;
+    gap: 1.4rem;
+    flex-direction: column;
+}
+
+.icon-stars{
+    display: flex;
+    gap: 1rem;
+}
+
+.rating h2{
+    color: var(--Very-Dark-Magenta);
+    font-weight: 700;
+}
+
+.rated-5-stars{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding-top: 1.4rem;
+    padding-left: 3rem;
+    padding-right: 5rem;
+    padding-bottom: 1.4rem;
+    border-radius: 0.5rem;
+    background-color: var(--Light-Grayish-Magenta);
+}
+
+.reviews{
+    position: relative;
+    right: 8rem;
+}
+
+.report-guru{
+    position: relative;
+    right: 4rem;
+}
+
+
+
+.buyer-feedback{
+    margin-top: 5rem;
+    gap: 3rem;
+}
+
+.verified-buyer{
+    max-width: 32rem;
+    border-radius: 1rem;
+    padding: 4rem 3rem;
+    background-color: var(--Very-Dark-Magenta);
+}
+
+.verified-buyer h2{
+    color: var(--White);
+    margin-bottom: 0.4rem;
+}
+
+.verified-buyer p{
+    color: var(--White);
+}
+
+.verified-buyer span{
+    color: var(--Soft-Pink);
+    display: block;
+    font-size: 1.5em;
+}
+
+.buyer-info{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.buyer-image{
+    width: 4rem;
+    height: 4rem;
+}
+
+.buyer-image img{
+    width: 100%;
+    border-radius:50%;
+}
+
+.roberts{
+    position: relative;
+    top: 2rem;
+}
+
+.wallace{
+    position: relative;
+    top: 4rem;
+}
+
+.attribution {
+    font-size: 1.5em;
+    text-align: center;
+}
+.attribution a {
+    color: hsl(228, 45%, 44%);
+    text-decoration: none;
+}
+
+
+@media screen and (max-width:1072px){
+    body{
+        padding: 0 2rem;
+    }
+}
+
+@media screen and (max-width:885px){
+    .bg-pattern-bottom-desktop,.bg-pattern-top-desktop{
+        display: none;
+    }
+    .container{
+        flex-direction: column;
+    }
+
+    h1{
+        text-align: center;
+        margin: auto;
+        margin-bottom: 2rem;
+    }
+
+    .description{
+        text-align: center;
+        margin: auto;
+        margin-bottom: 4rem;
+    }
+
+    .rated-5-stars{
+        flex-direction: column;
+        padding: 2rem 4rem;
+        gap: 1rem;
+    }
+
+    .reviews,.report-guru{
+        right: 0;
+    }
+
+    .buyer-feedback{
+        gap: 2rem;
+    }
+
+    .verified-buyer{
+        max-width: 70rem;
+    }
+
+    .roberts,.wallace{
+        top: 0;
+    }
+}
+
+@media screen and (max-width:435px){
+    .bg-pattern-top-mobile,.bg-pattern-bottom-mobile{
+        display: block;
+        position: absolute;
+    }
+
+    .bg-pattern-top-mobile{
+        top: 0;
+    }
+
+    .bg-pattern-bottom-mobile{
+        bottom: 0;
+    }
+
+    main{
+        padding: 7rem 0;
+        height: 100%;
+    }
+}
